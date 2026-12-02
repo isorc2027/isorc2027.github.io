@@ -172,6 +172,8 @@ roles:
         affiliation: "Mälardalen University, Sweden"
       - name: "Marisol Garcia-Valls"
         affiliation: "Universidad Politécnica de Valencia"
+      - name: "Anirudha S Gokhale"
+        affiliation: "Vanderbilt University"
 
 host:
   department: "Department of Computer Science and Engineering"
